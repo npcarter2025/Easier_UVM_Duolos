@@ -1,0 +1,2 @@
+#!/bin/bash
+perl ../../easier_uvm_gen.pl reg_agent.tpl port_agent.tpl out_monitor.tpl

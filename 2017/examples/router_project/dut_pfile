@@ -1,0 +1,25 @@
+# Pin mappings for dual_port_router
+# Format: agent_name.signal_name -> dut_port_name
+
+# Register interface
+reg_agent.addr   -> reg_addr
+reg_agent.wdata  -> reg_wdata
+reg_agent.en     -> reg_en
+reg_agent.we     -> reg_we
+reg_agent.rdata  -> reg_rdata
+
+# Port A
+port_agent_0.data  -> data_a
+port_agent_0.addr  -> addr_a
+port_agent_0.valid -> valid_a
+port_agent_0.ready -> ready_a
+
+# Port B
+port_agent_1.data  -> data_b
+port_agent_1.addr  -> addr_b
+port_agent_1.valid -> valid_b
+port_agent_1.ready -> ready_b
+
+# Output monitor
+out_monitor.data_out  -> data_out
+out_monitor.valid_out -> valid_out

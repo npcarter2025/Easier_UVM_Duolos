@@ -1,0 +1,256 @@
+
+Easier UVM Code Generator version 2017-01-19 (Send feedback to info@doulos.com)
+
+Parsing cmdline ...
+
+num args is 0
+Searching for regmodel flag
+Searching for prefix
+Searching for common template
+Searching for Syosil scoreboard path
+Searching for templates
+T_List:  myagent.tpl
+List: myagent.tpl
+Parsing common : common.tpl ...
+
+dut_top: dut
+dut_path: dut
+dut_pfile: dut_pfile
+Prefix: toplevel
+Project: project
+dut instance name: dut_inst
+My copyright string
+Name: My name
+email: my.email
+Tel: My telephone
+dept: My department
+company: My department
+year: My year
+version : Version_string
+timeunit: 1ns
+timeprecision: 1ns
+Backup: NO
+common package file name: common_pkg.sv
+common env package file name: common_env_pkg.sv
+regmodel_file: regmodel.sv
+top_reg_block_type: top_reg_block
+th_inc_inside_module = th_inc_inside_module.sv              inline
+tb_inc_inside_module = tb_inc_inside_module.sv              inline
+test_inc_before_class = test_inc_before_class.sv             inline
+test_inc_inside_class = test_inc_inside_class.sv             inline
+test_inc_after_class = test_inc_after_class.sv              inline
+test_prepend_to_build_phase = test_prepend_to_build_phase.sv       inline
+test_append_to_build_phase = test_append_to_build_phase.sv        inline
+top_env_inc_before_class = top_env_inc_before_class.sv          inline
+top_env_inc_inside_class = top_env_inc_inside_class.sv          inline
+top_env_inc_after_class = top_env_inc_after_class.sv           inline
+top_env_prepend_to_build_phase = top_env_prepend_to_build_phase.sv    inline
+top_env_append_to_build_phase = top_env_append_to_build_phase.sv     inline
+top_env_append_to_connect_phase = top_env_append_to_connect_phase.sv   inline
+top_env_append_to_run_phase = top_env_append_to_run_phase.sv       inline
+top_env_config_inc_before_class = top_env_config_inc_before_class.sv   inline
+top_env_config_inc_inside_class = top_env_config_inc_inside_class.sv   inline
+top_env_config_inc_after_class = top_env_config_inc_after_class.sv    inline
+top_seq_inc = top_seq_inc.sv                       inline
+nested_config_objects = yes
+config_var: // Extra configuration variables from common.tpl
+config_var: int count = 0;
+uvm_cmdline: +UVM_VERBOSITY=HIGH +UVM_OBJECTION_TRACE
+uvm_cmdline: +UVM_VERBOSITY=HIGH +UVM_OBJECTION_TRACE +UVM_PHASE_TRACE
+prefix for top-level names: toplevel
+$regmodel = 1
+get_pkg_name: found package name common_pkg
+get_env_pkg_name: found env package name common_env_pkg
+
+Parsing Templates ...
+
+Reading[1]: myagent.tpl
+agent_name: agent_name = myagent                     
+trans_item= mytrans
+trans_var: rand byte data;
+trans_var: typedef enum {up, down} dir_t;
+trans_enum_var: rand dir_t dir;
+trans_meta: time timestamp;
+trans_enum_meta: dir_t mode;
+config_var: // Extra configuration variables from myagent.tpl
+config_var: int count = 0;
+if_port = logic clk;
+if_port = byte data;
+env_clock_list: myagent clk
+clist[0]: myagent
+clist[1]: clk
+driver_inc = myagent_driver_inc.sv                 inline
+clist[0]: myagent
+clist[1]: clk
+monitor_inc = myagent_monitor_inc.sv                inline
+clist[0]: myagent
+clist[1]: clk
+agent_cover_inc = myagent_cover_inc.sv                  inline
+clist[0]: myagent
+clist[1]: clk
+clist[0]: myagent
+clist[1]: clk
+reg_cover_inc = myagent_env_cover_inc.sv              inline
+if_inc_inside_interface = if_inc_inside_interface.sv            inline
+clist[0]: myagent
+clist[1]: clk
+trans_inc_before_class = mytrans_inc_before_class.sv           inline
+clist[0]: myagent
+clist[1]: clk
+trans_inc_inside_class = mytrans_inc_inside_class.sv           inline
+clist[0]: myagent
+clist[1]: clk
+trans_inc_after_class = mytrans_inc_after_class.sv            inline
+clist[0]: myagent
+clist[1]: clk
+agent_inc_before_class = myagent_inc_before_class.sv           inline
+clist[0]: myagent
+clist[1]: clk
+agent_inc_inside_class = myagent_inc_inside_class.sv           inline
+clist[0]: myagent
+clist[1]: clk
+agent_inc_after_class = myagent_inc_after_class.sv            inline
+clist[0]: myagent
+clist[1]: clk
+agent_prepend_to_build_phase = myagent_prepend_to_build_phase.sv     inline
+clist[0]: myagent
+clist[1]: clk
+agent_append_to_build_phase = myagent_append_to_build_phase.sv      inline
+clist[0]: myagent
+clist[1]: clk
+agent_append_to_connect_phase = myagent_append_to_connect_phase.sv    inline
+clist[0]: myagent
+clist[1]: clk
+sequencer_inc_before_class = myagent_sequencer_inc_before_class.sv inline
+clist[0]: myagent
+clist[1]: clk
+sequencer_inc_inside_class = myagent_sequencer_inc_inside_class.sv inline
+clist[0]: myagent
+clist[1]: clk
+sequencer_inc_after_class = myagent_sequencer_inc_after_class.sv  inline
+clist[0]: myagent
+clist[1]: clk
+driver_inc_before_class = myagent_driver_inc_before_class.sv    inline
+clist[0]: myagent
+clist[1]: clk
+driver_inc_inside_class = myagent_driver_inc_inside_class.sv    inline
+clist[0]: myagent
+clist[1]: clk
+driver_inc_after_class = myagent_driver_inc_after_class.sv     inline
+clist[0]: myagent
+clist[1]: clk
+monitor_inc_before_class = myagent_monitor_inc_before_class.sv   inline
+clist[0]: myagent
+clist[1]: clk
+monitor_inc_inside_class = myagent_monitor_inc_inside_class.sv   inline
+clist[0]: myagent
+clist[1]: clk
+monitor_inc_after_class = myagent_monitor_inc_after_class.sv    inline
+clist[0]: myagent
+clist[1]: clk
+agent_cover_inc_before_class = myagent_cover_inc_before_class.sv     inline
+clist[0]: myagent
+clist[1]: clk
+agent_cover_inc_inside_class = myagent_cover_inc_inside_class.sv     inline
+clist[0]: myagent
+clist[1]: clk
+agent_cover_inc_after_class = myagent_cover_inc_after_class.sv      inline
+clist[0]: myagent
+clist[1]: clk
+agent_config_inc_before_class = myagent_config_inc_before_class.sv    inline
+clist[0]: myagent
+clist[1]: clk
+agent_config_inc_inside_class = myagent_config_inc_inside_class.sv    inline
+clist[0]: myagent
+clist[1]: clk
+agent_config_inc_after_class = myagent_config_inc_after_class.sv     inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_inc_before_class = myagent_env_inc_before_class.sv       inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_inc_inside_class = myagent_env_inc_inside_class.sv       inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_inc_after_class = myagent_env_inc_after_class.sv        inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_prepend_to_build_phase = myagent_env_prepend_to_build_phase.sv   inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_append_to_build_phase = myagent_env_append_to_build_phase.sv    inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_append_to_connect_phase = myagent_env_append_to_connect_phase.sv  inline
+clist[0]: myagent
+clist[1]: clk
+clist[0]: myagent
+clist[1]: clk
+reg_cover_inc_before_class = myagent_env_cover_inc_before_class.sv inline
+clist[0]: myagent
+clist[1]: clk
+reg_cover_inc_inside_class = myagent_env_cover_inc_inside_class.sv inline
+clist[0]: myagent
+clist[1]: clk
+reg_cover_inc_after_class = myagent_env_cover_inc_after_class.sv  inline
+agent_adapter_inc_before_class = myagent_adapter/inc_before_class.sv  inline
+clist[0]: myagent
+clist[1]: clk
+agent_adapter_inc_inside_class = myagent_adapter/inc_inside_class.sv  inline
+clist[0]: myagent
+clist[1]: clk
+agent_adapter_inc_after_class = myagent_adapter/inc_after_class.sv   inline
+clist[0]: myagent
+clist[1]: clk
+agent_seq_inc = myagent_seq_inc.sv                    inline
+clist[0]: myagent
+clist[1]: clk
+agent_env_seq_inc = myagent_env_seq_inc.sv                inline
+clist[0]: myagent
+clist[1]: clk
+clist[0]: myagent
+clist[1]: clk
+reg_access_mode: WR
+clist[0]: myagent
+clist[1]: clk
+reg_access_map: myagent_map
+clist[0]: myagent
+clist[1]: clk
+reg_access_block_type: bus_reg_block
+clist[0]: myagent
+clist[1]: clk
+reg_access_block_instance: .myagent
+clist[0]: myagent
+clist[1]: clk
+clist[0]: myagent
+clist[1]: clk
+clist[0]: myagent
+clist[1]: clk
+dir: project/tb/myagent
+Writing code to files
+AGENT-ITEM: mytrans
+var_decl=rand byte data;
+stripped_decl=rand byte data;
+VARIABLE type = byte, var = data
+var_decl=typedef enum {up, down} dir_t;
+Found type definition typedef enum {up, down} dir_t;
+var_decl=rand dir_t dir;
+stripped_decl=rand dir_t dir;
+VARIABLE type = dir_t, var = dir
+var_decl=time timestamp;
+stripped_decl=time timestamp;
+METADATA type = time, var = timestamp
+var_decl=dir_t mode;
+stripped_decl=dir_t mode;
+METADATA type = dir_t, var = mode
+
+Processing register layer
+rdir: project/tb/regmodel
+file1: ./regmodel.sv
+file2: project/tb/regmodel/regmodel.sv
+top env agents = 
+Generating testbench in project/tb
+Generating simulator scripts in project/sim
+env_list=myagent_env, agent_list=myagent,
+env_list=myagent_env, agent_list=myagent,
+Code Generation complete

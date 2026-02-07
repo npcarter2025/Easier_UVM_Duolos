@@ -1,0 +1,248 @@
+
+Easier UVM Code Generator version 2017-01-19 (Send feedback to info@doulos.com)
+
+Parsing cmdline ...
+
+num args is 2
+Searching for regmodel flag
+Searching for prefix
+Searching for common template
+Searching for Syosil scoreboard path
+Searching for templates
+T_List:  reg_agent.tpl
+List: reg_agent.tpl
+T_List:  reg_agent.tpl port_agent.tpl
+List: reg_agent.tpl
+List: port_agent.tpl
+T_List:  reg_agent.tpl port_agent.tpl out_monitor.tpl
+List: reg_agent.tpl
+List: port_agent.tpl
+List: out_monitor.tpl
+Parsing common : common.tpl ...
+
+dut_top: dual_port_router
+dut_path: dut
+dut_pfile: dut_pfile
+Prefix: router
+Project: router_tb
+dut instance name: dut_inst
+Router UVM Testbench
+Name: UVM Generator
+email: test@example.com
+dept: Verification
+company: Verification
+year: 2026
+version : 1.0
+timeunit: 1ns
+timeprecision: 1ns
+Backup: NO
+common package file name: router_common_pkg.sv
+common env package file name: router_common_env_pkg.sv
+regmodel_file: router_regmodel.sv
+top_reg_block_type: router_reg_block
+nested_config_objects = yes
+uvm_cmdline: +UVM_VERBOSITY=UVM_MEDIUM
+uvm_cmdline: +UVM_VERBOSITY=UVM_MEDIUM +UVM_PHASE_TRACE
+prefix for top-level names: router
+$regmodel = 1
+get_pkg_name: found package name router_common_pkg
+get_env_pkg_name: found env package name router_common_env_pkg
+
+Parsing Templates ...
+
+Reading[1]: reg_agent.tpl
+agent_name: agent_name = reg_agent
+trans_item= reg_trans
+trans_var: rand bit [3:0]  addr;
+trans_var: rand bit [31:0] wdata;
+trans_var: rand bit        we;
+trans_meta: bit [31:0] rdata;
+trans_meta: time timestamp;
+if_port = logic        clk;
+if_port = logic [3:0]  addr;
+if_port = logic [31:0] wdata;
+if_port = logic        en;
+if_port = logic        we;
+if_port = logic [31:0] rdata;
+env_clock_list: reg_agent clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+reg_access_mode: WR
+clist[0]: reg_agent
+clist[1]: clk
+reg_access_block_type: router_reg_block
+clist[0]: reg_agent
+clist[1]: clk
+reg_access_block_instance: 
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+dir: router_tb/tb/reg_agent
+Writing code to files
+AGENT-ITEM: reg_trans
+var_decl=rand bit [3:0]  addr;
+stripped_decl=rand bit     addr;
+VARIABLE type = bit, var = addr
+var_decl=rand bit [31:0] wdata;
+stripped_decl=rand bit    wdata;
+VARIABLE type = bit, var = wdata
+var_decl=rand bit        we;
+stripped_decl=rand bit        we;
+VARIABLE type = bit, var = we
+var_decl=bit [31:0] rdata;
+stripped_decl=bit    rdata;
+METADATA type = bit, var = rdata
+var_decl=time timestamp;
+stripped_decl=time timestamp;
+METADATA type = time, var = timestamp
+Reading[2]: port_agent.tpl
+agent_name: agent_name = port_agent
+clist[0]: reg_agent
+clist[1]: clk
+trans_item= port_trans
+clist[0]: reg_agent
+clist[1]: clk
+number_of_instances = 2
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[0]: reg_agent
+clist[1]: clk
+trans_var: rand bit [7:0] data;
+clist[0]: reg_agent
+clist[1]: clk
+trans_var: rand bit [1:0] addr;
+clist[0]: reg_agent
+clist[1]: clk
+trans_meta: bit ready;
+clist[0]: reg_agent
+clist[1]: clk
+trans_meta: time timestamp;
+clist[0]: reg_agent
+clist[1]: clk
+if_port = logic       clk;
+clist[0]: reg_agent
+clist[1]: clk
+if_port = logic [7:0] data;
+clist[0]: reg_agent
+clist[1]: clk
+if_port = logic [1:0] addr;
+clist[0]: reg_agent
+clist[1]: clk
+if_port = logic       valid;
+clist[0]: reg_agent
+clist[1]: clk
+if_port = logic       ready;
+clist[0]: reg_agent
+clist[1]: clk
+env_clock_list: reg_agent clk port_agent clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+dir: router_tb/tb/port_agent
+Writing code to files
+AGENT-ITEM: port_trans
+var_decl=rand bit [7:0] data;
+stripped_decl=rand bit    data;
+VARIABLE type = bit, var = data
+var_decl=rand bit [1:0] addr;
+stripped_decl=rand bit    addr;
+VARIABLE type = bit, var = addr
+var_decl=bit ready;
+stripped_decl=bit ready;
+METADATA type = bit, var = ready
+var_decl=time timestamp;
+stripped_decl=time timestamp;
+METADATA type = time, var = timestamp
+Reading[3]: out_monitor.tpl
+agent_name: agent_name = out_monitor
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+trans_item= out_trans
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+trans_var: bit [1:0] channel;
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+trans_var: bit [7:0] data;
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+trans_meta: time timestamp;
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+if_port = logic       clk;
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+if_port = logic [7:0] data_out [4];
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+if_port = logic       valid_out [4];
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+env_clock_list: reg_agent clk port_agent clk out_monitor clk
+clist[0]: reg_agent
+clist[1]: clk
+clist[2]: port_agent
+clist[3]: clk
+clist[4]: out_monitor
+clist[5]: clk
+dir: router_tb/tb/out_monitor
+Writing code to files
+AGENT-ITEM: out_trans
+var_decl=bit [1:0] channel;
+stripped_decl=bit    channel;
+VARIABLE type = bit, var = channel
+var_decl=bit [7:0] data;
+stripped_decl=bit    data;
+VARIABLE type = bit, var = data
+var_decl=time timestamp;
+stripped_decl=time timestamp;
+METADATA type = time, var = timestamp
+
+Processing register layer
+rdir: router_tb/tb/regmodel
+file1: ./router_regmodel.sv
+file2: router_tb/tb/regmodel/router_regmodel.sv
+top env agents = port_agent out_monitor
+Generating testbench in router_tb/tb
+Generating simulator scripts in router_tb/sim
+env_list=reg_agent_env, agent_list=reg_agent port_agent out_monitor,
+env_list=reg_agent_env, agent_list=reg_agent port_agent out_monitor,
+Code Generation complete
